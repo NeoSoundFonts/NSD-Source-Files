@@ -3,6 +3,7 @@
 *.xpf text eol=lf
 
 *.sf2 binary
+*.syx binary
 *.xiz binary
 *.omp binary
 *.fxp binary
